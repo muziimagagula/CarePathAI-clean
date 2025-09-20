@@ -1,0 +1,12 @@
+CarePath AI — Diagnosis Report
+
+Generated: 2025-09-14T22:10:34.291713
+
+Diagnosis:
+Error analyzing symptoms: Error code: 404 - {'error': {'message': 'The model `gpt-4o-mini-preview` does not exist or you do not have access to it.', 'type': 'invalid_request_error', 'param': None, 'code': 'model_not_found'}}
+
+Risk Level: Moderate
+
+Next Steps:
+Please consult a medical professional.
+

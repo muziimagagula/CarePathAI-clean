@@ -1,0 +1,11 @@
+credentials:
+  usernames:
+    admin:
+      name: Admin
+      email: admin@carepath.ai
+      password: '$2b$12$gAIOHGu98S8vS3rZEVzlQe5O6pAxFzzH8mPOYZaSz2EYeookCmOr2'  # hash for 'admin123'
+
+cookie:
+  expiry_days: 1
+  key: XfR$94kd_a7Pz9#28JvKqT     # use something secure and unique
+  name: carepath_auth

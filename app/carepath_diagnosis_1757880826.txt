@@ -1,0 +1,12 @@
+CarePath AI — Diagnosis Report
+
+Generated: 2025-09-14T22:13:46.756100
+
+Diagnosis:
+Error analyzing symptoms: Error code: 429 - {'error': {'message': 'You exceeded your current quota, please check your plan and billing details. For more information on this error, read the docs: https://platform.openai.com/docs/guides/error-codes/api-errors.', 'type': 'insufficient_quota', 'param': None, 'code': 'insufficient_quota'}}
+
+Risk Level: Moderate
+
+Next Steps:
+Please consult a medical professional.
+

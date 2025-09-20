@@ -1,0 +1,12 @@
+CarePath AI — Diagnosis Report
+
+Generated: 2025-09-14T22:20:26.979513
+
+Diagnosis:
+None
+
+Risk Level: Moderate
+
+Next Steps:
+Please consult a medical professional.
+
